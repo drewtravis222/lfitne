@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operator Forms</title>
+  <style>
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f8f2a;display:flex;align-items:center;justify-content:center}
+    .wrap{max-width:900px;text-align:center;padding:24px}
+    h1{color:#fff;font-size:44px;margin:0 0 18px}
+    .btn{display:block;width:100%;max-width:620px;margin:14px auto;padding:26px 20px;
+         font-size:30px;border-radius:14px;border:0;background:#fff;color:#0f8f2a;
+         font-weight:800;text-decoration:none;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+    .btn:active{transform:scale(.98)}
+    .note{color:#fff;opacity:.85;margin-top:10px;font-size:16px}
+  </style>
+  <script>
+    // Optional: reset to this menu after 90s of inactivity
+    let t; function reset(){clearTimeout(t); t=setTimeout(()=>location.reload(), 90000);}
+    ['click','touchstart','keydown','mousemove'].forEach(e=>addEventListener(e,reset,{passive:true}));
+    reset();
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Choose a Form</h1>
+    <a class="btn" href="https://forms.office.com/Pages/DesignPageV2.aspx?origin=NeoPortalPage&subpage=design&id=IRgc0PQkjE2bL7bdcoK_luUyvLAZrYlBm-KaIic1vVVUMFNLV05XU1I1OUZGWFk1T0lDVzJUTlkyQS4u&topview=Preview" target="_self">Training Request Form</a>
+    <a class="btn" href="https://forms.office.com/Pages/DesignPageV2.aspx?origin=NeoPortalPage&subpage=design&id=IRgc0PQkjE2bL7bdcoK_luUyvLAZrYlBm-KaIic1vVVUQ0MyWFVGUkdKTUdOSERHSzRIQkUxTEIzUS4u&topview=Preview" target="_self">Refresher Training Record</a>
+    <div class="note">This kiosk returns to the menu after 90 seconds of inactivity.</div>
+  </div>
+</body>
+</html>
